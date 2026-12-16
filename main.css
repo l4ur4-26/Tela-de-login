@@ -1,0 +1,44 @@
+*{
+    margin:0;
+    padding: 0;
+    font-family:sans-serif;
+}
+
+body{
+    background: url(img123.jpg);
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height:100vh ;
+
+}
+
+.container{
+    width:420px ;
+    background: transparent;
+    border: 4px solid #19191b17;
+    border-radius: 10px;
+    padding-top: 25px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 25px;
+    outline: none;
+
+}
+
+.container h1{
+    font-size: 36px ;
+    text-align: center;
+    color: rgb(22, 24, 28);
+}
+
+.form-label{
+    font-size: 25px;
+    color: rgb(21, 22, 23);
+}
+
+.container img{
+    position: absolute;
+    margin-top: 7px;
+}
